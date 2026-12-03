@@ -1,0 +1,12 @@
+# Nur die Webseite gehört in dieses Repo: keine Programme, Mods oder Spieldateien
+*.exe
+*.dll
+*.pdb
+*.ba2
+*.bsa
+*.esm
+*.esp
+*.esl
+*.nif
+*.dds
+*.hkx
